@@ -43,4 +43,28 @@ Delivery reliability is the clearest lever for customer satisfaction in this dat
 
 **Monthly delivered orders**
 
-![Monthly sales](03_aylik_satislar.png
+![Monthly sales](03_aylik_satislar.png)
+
+**Top 10 categories by revenue**
+
+![Top categories](04_kategori_ciro.png)
+
+**Customers by state (%)**
+
+![Customers by state](02_musteri_eyaletleri.png)
+
+**Payment methods**
+
+![Payment methods](01_odeme_yontemleri.png)
+
+## Data
+
+- **Source:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle (real, anonymised data).
+- **Size:** 99,441 orders, 112,650 order items, 32,951 products, 99,224 reviews.
+- **Currency:** Brazilian real (BRL).
+- **License:** CC BY-NC-SA 4.0 (non-commercial use).
+- **Data cleaning:** The monthly trend (analysis 3) and the delivery analysis (analysis 5) use delivered orders only. 2016 is excluded from the monthly trend because data collection had only just started. 3 payments with type `not_defined` and value 0 were removed.
+
+## Tools
+
+PostgreSQL · pgAdmin 4 · Python (matplotlib) for charts
